@@ -18,9 +18,11 @@ date_footer: "YYYY-MM-DD"
 header_title: "A Determinate Order: The Sign Runs of the Keiper-Li Second Differences"
 ---
 
-*Version 1.0.1, 2026-12-11. This text is licensed under CC BY 4.0.*
-
 **Abstract.** This Ontological Bridge Essay reads four papers on one sequence, the second differences $c_n=\lambda_{n+1}-2\lambda_n+\lambda_{n-1}$ of the Keiper-Li coefficients, as one study of how a sequence that looks erratic is in fact fixed down to its longest run. Unconditionally, $c_n$ takes both signs infinitely often and is positive exactly up to $n=117$ [SC26]; assuming the Riemann hypothesis, every run of one sign has length at most $621$ [SR26], then $592$ [TP26], then $590$ [LR26]; and assuming in addition a hypothesis of linear independence on the zero angles, the longest run is exactly $590$ [LR26]. On 20 November 2026 Levent Alpöge released a Lean-verified proof of the Riemann hypothesis [Alp26], with peer review ongoing; with it these upper bounds become unconditional, and only the exact equality needs a further hypothesis. Part A states only these results, each with the hypotheses it uses and the way it was checked; nothing in this essay is itself a proof of the Riemann hypothesis. Part B is a philosophical and physical synthesis that reads the sequence as the interference of the zeros of the zeta function and links it to the Principle of Sufficient Reason as *The God Series* states it; it is argued, not proved, and none of it follows from the theorems.
+
+**Keywords.** Riemann hypothesis, Keiper-Li coefficients, second differences, sign runs, zeros of the zeta function, ontological mathematics.
+
+*Version 1.0.2, 2026-12-11. This text is licensed under CC BY 4.0.*
 
 # Introduction {#sec.intro .unnumbered}
 
@@ -123,7 +125,7 @@ In this reading, a sign run is a stretch of constructive interference. For $c_n$
 
 \begin{figure}[H]
 \centering
-\includegraphics[width=0.92\linewidth]{figures/fig3_torus_projection.pdf}
+\includegraphics[width=0.74\linewidth]{figures/fig3_torus_projection.pdf}
 \caption{The torus picture. A point $x$ of the torus $\mathbb{T}^\infty$ fixes one phase for each zero; at each step every phase turns by its own angle $\theta_k$. The weighted sum of the cosines gives a sign at each step, and the sequence of signs is a projection of the motion on the torus. At $x=0$ it is the sign sequence of $c_j$.}
 \end{figure}
 
