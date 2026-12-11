@@ -1,0 +1,44 @@
+\documentclass[10pt,border=2pt]{standalone}
+\input{style.tex}
+\begin{document}
+\begin{tikzpicture}
+\node at (330,270) {\footnotesize $x_1$};
+\draw[axis, line width=0.7pt] (430,270) circle[radius=0.648cm];
+\draw[vec, line width=1.1pt] (430,270) -- ++(-40:47);
+\draw[-{Stealth[length=4pt]}, ochre, line width=1pt] (430,270) ++(-22:59) arc[start angle=-22, end angle=-62, radius=0.765cm];
+\node at (330,390) {\footnotesize $x_2$};
+\draw[axis, line width=0.7pt] (430,390) circle[radius=0.544cm];
+\draw[vec, line width=1.1pt] (430,390) -- ++(-130:39);
+\draw[-{Stealth[length=4pt]}, ochre, line width=1pt] (430,390) ++(-112:51) arc[start angle=-112, end angle=-152, radius=0.661cm];
+\node at (330,500) {\footnotesize $x_3$};
+\draw[axis, line width=0.7pt] (430,500) circle[radius=0.467cm];
+\draw[vec, line width=1.1pt] (430,500) -- ++(-250:33);
+\draw[-{Stealth[length=4pt]}, ochre, line width=1pt] (430,500) ++(-232:45) arc[start angle=-232, end angle=-272, radius=0.583cm];
+\node at (430,562) {\footnotesize $\vdots$};
+\node at (430,625) {\scriptsize a point $x$ of the torus $\mathbb{T}^\infty$:};
+\node at (430,655) {\scriptsize phase $k$ turns by $\theta_k$ at each step};
+\draw[edge] (535,390) -- (830,390);
+\node[grey] at (680,360) {\scriptsize $F_x(j)=\sum_k a_k\cos(j\theta_k+x_k)$};
+\fill[softblue!75] (873,390) rectangle (897,348);
+\fill[softblue!75] (903,390) rectangle (927,348);
+\fill[softblue!75] (933,390) rectangle (957,348);
+\fill[softblue!75] (963,390) rectangle (987,348);
+\fill[softblue!75] (993,390) rectangle (1017,348);
+\fill[softblue!75] (1023,390) rectangle (1047,348);
+\fill[softblue!75] (1053,390) rectangle (1077,348);
+\fill[softorange!75] (1083,390) rectangle (1107,432);
+\fill[softorange!75] (1113,390) rectangle (1137,432);
+\fill[softorange!75] (1143,390) rectangle (1167,432);
+\fill[softorange!75] (1173,390) rectangle (1197,432);
+\fill[softblue!75] (1203,390) rectangle (1227,348);
+\fill[softblue!75] (1233,390) rectangle (1257,348);
+\fill[softblue!75] (1263,390) rectangle (1287,348);
+\fill[softorange!75] (1293,390) rectangle (1317,432);
+\fill[softorange!75] (1323,390) rectangle (1347,432);
+\draw[axis] (862,390) -- (1358,390);
+\draw[<->, navy, line width=0.8pt] (873,322) -- (1077,322);
+\node[navy] at (975.0,300) {\scriptsize one run};
+\node at (1110.0,490) {\scriptsize the sign sequence $j\mapsto\operatorname{sign}F_x(j)$;};
+\node at (1110.0,520) {\scriptsize at $x=0$ it is the sign sequence of $c_j$};
+\end{tikzpicture}
+\end{document}

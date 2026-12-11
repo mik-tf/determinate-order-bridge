@@ -1,0 +1,20 @@
+\documentclass[10pt,border=2pt]{standalone}
+\input{style.tex}
+\begin{document}
+\begin{tikzpicture}
+\node[anchor=west, text=brown] at (262,214) {\footnotesize\bfseries ASSUMING RH AND INDEPENDENCE OF THE ANGLES};
+\draw[card, draw=brown] (260,236) rectangle (1230,344);
+\node at (745,271) {\footnotesize the longest run of $c_n$ is exactly $590$ [LR26]; \quad runs of $589$ have positive density [TP26]};
+\node at (745,315) {\scriptsize density of sign changes between $0.9694$ and $0.9711$ times $\theta_1/\pi$ [SR26]};
+\node[anchor=west, text=navy] at (262,374) {\footnotesize\bfseries ASSUMING RH (with certified zero data)};
+\draw[card, draw=navy] (260,396) rectangle (1230,504);
+\node at (745,431) {\footnotesize every run of one sign has length $\le621$ [SR26] $\to$ $\le592$ [TP26] $\to$ $\le590$ [LR26]};
+\node at (745,475) {\scriptsize torus value in $[589,592]$ [TP26], then exactly $590$ [LR26]};
+\node[anchor=west, text=black!65] at (262,534) {\footnotesize\bfseries UNCONDITIONAL};
+\draw[card, draw=black!65] (260,556) rectangle (1230,664);
+\node at (745,591) {\footnotesize $c_n>0$ and $c_n<0$ each for infinitely many $n$; \quad $c_1,\dots,c_{117}>0>c_{118}$};
+\node at (745,635) {\scriptsize no hypothesis [SC26]};
+\draw[edge, draw=black!55] (1272,664) -- (1272,236);
+\node[anchor=west, grey] at (1290,450) {\scriptsize\shortstack[l]{more\\assumed}};
+\end{tikzpicture}
+\end{document}
